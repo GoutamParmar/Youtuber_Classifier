@@ -1,5 +1,5 @@
 # Youtuber_Classifier
-This project leverages Data Science and Machine learning technologies simultaneously./
+This project leverages Data Science and Machine learning technologies simultaneously.\
 In this data science and machine learning project, we classify sports personalities. We restrict classification to only 5 people,
 
 Technical Guruji
