@@ -2,12 +2,13 @@
 This project leverages Data Science and Machine learning technologies simultaneously.\
 In this data science and machine learning project, we classify sports personalities. We restrict classification to only 5 people,
 
-Technical Guruji
-Bhuvan Bam
-Sandeep Maheshwari
-Mr Beast
-Pewdiepie
-Here is the folder structure,
+1. Technical Guruji\
+2. Bhuvan Bam\
+3. Sandeep Maheshwari\
+4. Mr Beast\
+5. Pewdiepie\
+   
+Here is the folder structure,\
 
 UI : This contains ui website code
 server: Python flask server
